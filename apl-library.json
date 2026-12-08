@@ -1,0 +1,20 @@
+{
+  "name": "tgcodes",
+  "package": "tgcodes",
+  "version": "1.0.0",
+  "title": "مكتبة tgcodes — مكتبة tgcodes للغة APL للغة APL",
+  "description": "مكتبة tgcodes للغة APL. كلمات عربية للغة APL تلف حزمة tgcodes.",
+  "entry": "tgcodes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tgcodes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tgcodes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tgcodes"
+}
