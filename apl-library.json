@@ -3,7 +3,7 @@
  "package": "tgcodes",
  "version": "1.0.0",
  "title": "مكتبة tgcodes للغة APL",
- "description": "مكتبة tgcodes للغة APL. كلمات عربية للغة APL تلف حزمة tgcodes.",
+ "description": "طلبات واجهة تيليجرام بأسماء عربية: المصادقة والحالة.",
  "entry": "tgcodes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
